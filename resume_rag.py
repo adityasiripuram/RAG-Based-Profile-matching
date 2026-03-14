@@ -63,17 +63,58 @@ def heuristic_extract_name(text: str) -> str:
 
 
 def heuristic_extract_skills(text: str) -> List[str]:
-    # Very simple heuristic: look for a 'Skills' section and split by commas / slashes
-    skills_section_pattern = re.compile(r"(skills|technical skills)\s*:?(.*)", re.IGNORECASE)
+    """
+    Heuristic skills extractor that supports both:
+    - Inline formats: "Skills: Python, SQL, AWS"
+    - Block formats:
+        Skills:
+        Python
+        SQL
+        AWS
+    """
     skills: List[str] = []
-    for line in text.splitlines():
-        m = skills_section_pattern.search(line)
+    lines = text.splitlines()
+
+    # Regex to detect the start of a skills section
+    header_pattern = re.compile(r"^\s*(skills|technical skills)\s*:?\s*(.*)$", re.IGNORECASE)
+    in_skills_block = False
+
+    for raw_line in lines:
+        line = raw_line.strip()
+
+        # Detect the header line
+        m = header_pattern.match(line)
         if m:
+            in_skills_block = True
             tail = m.group(2)
-            parts = re.split(r"[,/|]", tail)
+            if tail:
+                # Inline skills on the same line as the header
+                parts = re.split(r"[,/|;]", tail)
+                skills.extend(p.strip() for p in parts if p.strip())
+            # Move to next line to possibly read block items
+            continue
+
+        if in_skills_block:
+            # Stop the block if we hit an empty line or a likely new section header
+            if not line:
+                in_skills_block = False
+                continue
+            if line.endswith(":") and len(line.split()) <= 4:
+                # Likely a new section like "Experience:", "Education:", etc.
+                in_skills_block = False
+                continue
+
+            # Treat the whole line as one or more skills (comma / slash / pipe separated)
+            parts = re.split(r"[,/|;]", line)
             skills.extend(p.strip() for p in parts if p.strip())
-    # Deduplicate and normalize casing
-    return sorted({s for s in skills})
+
+    # Deduplicate and normalize casing, but keep original text form where possible
+    normalized = {}
+    for s in skills:
+        key = s.lower()
+        if key and key not in normalized:
+            normalized[key] = s.strip()
+    return sorted(normalized.values())
 
 
 def heuristic_extract_years_experience(text: str) -> Optional[float]:
@@ -252,20 +293,24 @@ def index_resumes(
         batch = all_chunks[i : i + batch_size]
         texts = [c.text for c in batch]
         embeddings = model.encode(texts, show_progress_bar=False, convert_to_numpy=True)
+
+        # Chroma metadata must use simple JSON-serializable scalar types.
+        # To be safe across versions, store everything as strings.
         metadatas = []
         for c in batch:
-            # Chroma does not accept empty list metadata values; store skills as a comma-separated string.
-            skills_str = ", ".join(c.skills) if c.skills else None
-            metadatas.append(
-                {
-                    "candidate_name": c.candidate_name,
-                    "resume_path": c.resume_path,
-                    "section": c.section,
-                    "skills": skills_str,
-                    "years_experience": c.years_experience,
-                    "education": c.education,
-                }
-            )
+            skills_str = ", ".join(c.skills) if isinstance(c.skills, list) else ""
+            meta: Dict[str, Any] = {
+                "candidate_name": str(c.candidate_name),
+                "resume_path": str(c.resume_path),
+                "section": str(c.section),
+            }
+            if skills_str:
+                meta["skills"] = skills_str
+            if c.years_experience is not None:
+                meta["years_experience"] = str(c.years_experience)
+            if c.education is not None:
+                meta["education"] = str(c.education)
+            metadatas.append(meta)
 
         collection.add(
             ids=[c.id for c in batch],
