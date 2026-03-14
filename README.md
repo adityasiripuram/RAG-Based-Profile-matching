@@ -62,7 +62,22 @@ The system:
   - `pandas`
   - `jupyter`
 
-Install dependencies:
+Install dependencies to Run in terminal:
 
-```bash
+-`Create and activate virtual environment (recommended)`
+python -m venv .venv
+.\.venv\Scripts\activate
+
+-`Install Python dependencies`
 pip install -r requirements.txt
+
+-`Indexing resumes (build the vector DB) `
+python resume_rag.py --resumes_dir resumes
+
+-`Providing the job description inline`
+python job_matcher.py --job_description "We need a Python engineer with 3+ years of experience in ML and APIs" --critical_skills "Python" "Machine Learning" --min_years_experience 3 --top_k 10
+
+or
+
+python job_matcher.py --job_description_file job_descriptions\job_description_01.txt --critical_skills "Python" "Machine Learning" --min_years_experience 3 --top_k 10
+
