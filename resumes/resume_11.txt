@@ -1,0 +1,15 @@
+James Thomas
+Backend Engineer
+
+Skills:
+Node.js
+Express
+MongoDB
+Docker
+REST APIs
+
+Experience:
+4 years developing backend services.
+
+Education:
+B.Tech Computer Science

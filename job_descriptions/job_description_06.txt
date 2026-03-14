@@ -1,0 +1,11 @@
+Data Scientist
+
+Requirements:
+Python
+Machine Learning
+Pandas
+Scikit-learn
+SQL
+
+Responsibilities:
+Build predictive models and analytics solutions.

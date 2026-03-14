@@ -1,0 +1,15 @@
+Olivia Wilson
+Frontend Developer
+
+Skills:
+HTML
+CSS
+JavaScript
+React
+Redux
+
+Experience:
+3 years building responsive UI applications.
+
+Education:
+B.Sc Computer Science

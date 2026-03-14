@@ -1,0 +1,15 @@
+John Doe
+Software Engineer
+
+Skills:
+Python
+Machine Learning
+SQL
+FastAPI
+TensorFlow
+
+Experience:
+3 years experience building AI applications using Python and TensorFlow.
+
+Education:
+B.Tech Computer Science

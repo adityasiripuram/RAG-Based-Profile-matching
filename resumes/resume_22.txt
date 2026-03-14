@@ -1,0 +1,15 @@
+Harper Scott
+Data Scientist
+
+Skills:
+Python
+Machine Learning
+Pandas
+Scikit-learn
+SQL
+
+Experience:
+4 years predictive analytics.
+
+Education:
+M.Sc Data Science

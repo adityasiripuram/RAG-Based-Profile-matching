@@ -1,0 +1,10 @@
+Full Stack Developer
+
+Requirements:
+React
+Node.js
+MongoDB
+JavaScript
+
+Responsibilities:
+Develop frontend and backend web applications.

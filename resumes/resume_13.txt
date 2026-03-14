@@ -1,0 +1,15 @@
+William White
+Python Developer
+
+Skills:
+Python
+Django
+Flask
+PostgreSQL
+REST APIs
+
+Experience:
+4 years building backend services.
+
+Education:
+B.Sc Computer Science

@@ -1,0 +1,11 @@
+Backend Developer
+
+Requirements:
+Java or Python
+Spring Boot or FastAPI
+SQL databases
+Docker
+REST APIs
+
+Responsibilities:
+Develop scalable backend systems.

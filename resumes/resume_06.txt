@@ -1,0 +1,15 @@
+Emily Davis
+Data Scientist
+
+Skills:
+Python
+Pandas
+Machine Learning
+Scikit-learn
+SQL
+
+Experience:
+5 years performing predictive analytics.
+
+Education:
+M.Sc Data Science

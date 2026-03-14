@@ -1,0 +1,11 @@
+DevOps Engineer
+
+Requirements:
+AWS
+Docker
+Kubernetes
+CI/CD
+Linux
+
+Responsibilities:
+Manage infrastructure and automate deployment.

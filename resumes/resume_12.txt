@@ -1,0 +1,15 @@
+Isabella Jackson
+Cloud Engineer
+
+Skills:
+AWS
+Terraform
+Docker
+Kubernetes
+Python
+
+Experience:
+5 years building scalable cloud infrastructure.
+
+Education:
+B.Tech Information Technology

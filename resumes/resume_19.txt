@@ -1,0 +1,15 @@
+Henry Allen
+DevOps Specialist
+
+Skills:
+AWS
+Docker
+Kubernetes
+Terraform
+Linux
+
+Experience:
+5 years managing infrastructure automation.
+
+Education:
+B.Tech Information Technology

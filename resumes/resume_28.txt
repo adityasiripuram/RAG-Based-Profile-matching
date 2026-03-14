@@ -1,0 +1,15 @@
+Sofia Roberts
+Frontend Developer
+
+Skills:
+React
+JavaScript
+CSS
+HTML
+Redux
+
+Experience:
+3 years building web UI.
+
+Education:
+B.Sc Computer Science

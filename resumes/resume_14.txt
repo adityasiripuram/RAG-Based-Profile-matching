@@ -1,0 +1,15 @@
+Mia Harris
+Data Engineer
+
+Skills:
+Python
+Spark
+Hadoop
+SQL
+Airflow
+
+Experience:
+5 years building ETL data pipelines.
+
+Education:
+M.Tech Data Engineering

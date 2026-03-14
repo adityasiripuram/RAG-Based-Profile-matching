@@ -1,0 +1,15 @@
+Daniel Green
+Mobile Developer
+
+Skills:
+Kotlin
+Android
+Firebase
+REST APIs
+Java
+
+Experience:
+4 years building Android apps.
+
+Education:
+B.Tech Software Engineering

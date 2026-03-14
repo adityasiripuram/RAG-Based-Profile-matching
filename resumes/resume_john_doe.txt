@@ -1,0 +1,11 @@
+Jane Smith
+Data Analyst
+
+Skills:
+- Excel
+- SQL
+- Power BI
+- Python
+
+Experience:
+Worked on data visualization dashboards and Python automation scripts.

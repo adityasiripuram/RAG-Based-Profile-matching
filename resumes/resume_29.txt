@@ -1,0 +1,15 @@
+Joseph Turner
+Backend Developer
+
+Skills:
+Python
+FastAPI
+PostgreSQL
+Docker
+Microservices
+
+Experience:
+4 years building scalable APIs.
+
+Education:
+B.Tech Computer Science

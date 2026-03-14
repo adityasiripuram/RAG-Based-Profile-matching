@@ -1,0 +1,15 @@
+Michael Brown
+DevOps Engineer
+
+Skills:
+Docker
+Kubernetes
+AWS
+CI/CD
+Linux
+
+Experience:
+4 years managing cloud infrastructure and pipelines.
+
+Education:
+B.Tech Computer Engineering

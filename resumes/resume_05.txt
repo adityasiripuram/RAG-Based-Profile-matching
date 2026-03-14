@@ -1,0 +1,15 @@
+David Kim
+Full Stack Developer
+
+Skills:
+JavaScript
+React
+Node.js
+MongoDB
+Express
+
+Experience:
+4 years building MERN stack web applications.
+
+Education:
+B.Tech Information Technology

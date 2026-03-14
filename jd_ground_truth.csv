@@ -1,0 +1,6 @@
+job_id,job_description_file,expected_resume_paths
+job_01,job_descriptions/job_description_01.txt,resumes/resume_04.txt|resumes/resume_20.txt|resumes/resume_30.txt
+job_02,job_descriptions/job_description_02.txt,resumes/resume_02.txt|resumes/resume_17.txt
+job_03,job_descriptions/job_description_03.txt,resumes/resume_29.txt|resumes/resume_21.txt
+job_04,job_descriptions/job_description_04.txt,resumes/resume_7.txt
+job_05,job_descriptions/job_description_05.txt,resumes/resume_4.txt|resumes/resume_24.txt

@@ -1,0 +1,15 @@
+Amelia Hall
+Frontend Engineer
+
+Skills:
+React
+JavaScript
+HTML
+CSS
+Next.js
+
+Experience:
+3 years building web applications.
+
+Education:
+B.Tech Computer Science

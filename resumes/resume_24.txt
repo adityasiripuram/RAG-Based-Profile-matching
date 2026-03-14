@@ -1,0 +1,15 @@
+Abigail Adams
+Full Stack Engineer
+
+Skills:
+React
+Node.js
+MongoDB
+Express
+JavaScript
+
+Experience:
+4 years building web platforms.
+
+Education:
+B.Sc Computer Science

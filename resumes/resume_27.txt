@@ -1,0 +1,15 @@
+David Perez
+Cloud Engineer
+
+Skills:
+AWS
+Docker
+Kubernetes
+Terraform
+Linux
+
+Experience:
+5 years building cloud systems.
+
+Education:
+B.Tech Computer Engineering

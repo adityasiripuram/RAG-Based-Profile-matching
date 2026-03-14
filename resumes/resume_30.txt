@@ -1,0 +1,15 @@
+Grace Phillips
+Machine Learning Engineer
+
+Skills:
+Python
+Machine Learning
+TensorFlow
+Scikit-learn
+Deep Learning
+
+Experience:
+5 years developing ML models.
+
+Education:
+M.Tech Artificial Intelligence

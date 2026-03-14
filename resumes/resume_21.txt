@@ -1,0 +1,15 @@
+Alexander King
+Backend Developer
+
+Skills:
+Java
+Spring Boot
+PostgreSQL
+Docker
+REST APIs
+
+Experience:
+5 years developing backend services.
+
+Education:
+B.Tech Computer Science

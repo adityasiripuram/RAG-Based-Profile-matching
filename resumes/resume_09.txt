@@ -1,0 +1,15 @@
+Daniel Martinez
+AI Engineer
+
+Skills:
+Python
+Machine Learning
+Deep Learning
+TensorFlow
+Computer Vision
+
+Experience:
+4 years developing AI models for image recognition.
+
+Education:
+M.Tech Artificial Intelligence

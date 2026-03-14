@@ -1,0 +1,15 @@
+Sarah Johnson
+Machine Learning Engineer
+
+Skills:
+Python
+Deep Learning
+TensorFlow
+PyTorch
+NLP
+
+Experience:
+4 years building machine learning models for NLP systems.
+
+Education:
+M.Tech Artificial Intelligence

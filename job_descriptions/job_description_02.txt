@@ -1,0 +1,10 @@
+Data Analyst
+
+Requirements:
+SQL
+Excel
+Power BI or Tableau
+Python
+
+Responsibilities:
+Build dashboards and analyze business data.

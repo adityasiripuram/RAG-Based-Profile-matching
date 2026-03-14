@@ -1,0 +1,15 @@
+Benjamin Clark
+AI Researcher
+
+Skills:
+Python
+Deep Learning
+PyTorch
+NLP
+Transformers
+
+Experience:
+6 years researching deep learning models.
+
+Education:
+PhD Artificial Intelligence

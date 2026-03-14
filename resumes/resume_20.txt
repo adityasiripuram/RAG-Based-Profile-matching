@@ -1,0 +1,15 @@
+Evelyn Young
+Machine Learning Engineer
+
+Skills:
+Python
+Machine Learning
+TensorFlow
+Computer Vision
+OpenCV
+
+Experience:
+4 years building CV systems.
+
+Education:
+M.Tech Artificial Intelligence
